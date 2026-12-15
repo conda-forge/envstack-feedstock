@@ -1,5 +1,5 @@
 {% set name = "envstack" %}
-{% set version = "1.0.5" %}
+{% set version = "1.1.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: f438a39bf8915092ff5037d095b4458dbde4b8bd3bad62c0d5f94046cc571a64
+  sha256: 57fc9f02c53d270ac8dc6d0ecfca4160d77a2cc6bf60aaf821435b5f49901715
 
 build:
   noarch: python
